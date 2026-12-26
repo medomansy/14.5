@@ -1,8 +1,6 @@
 CACHE MANIFEST
-# rev 24 - ar-purple-ui
-# rev 6
+# rev 24
 
-CACHE:
 index.html
 f.ttf
 goldhen.bin
@@ -13,3 +11,4 @@ NETWORK:
 
 FALLBACK:
 index.html index.html
+
