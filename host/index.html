@@ -1,26 +1,109 @@
 <!doctype html>
-<html lang="ar" dir="ltr" manifest="cache.appcache">
+<html lang="ar" dir="rtl" manifest="cache.appcache">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>المنسي لخدمات البلايستيشن | تعديلة إصدارات 9.00 - 14.05</title>
+<title>تعديل PS4 من 9.00 إلى 14.05 — المنسي لخدمات البلايستيشن والموبايل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 /* ===== UI: base & layout (options rail width: 23rem; keep .wrap padding-right, .ver-pill right and #footer right in sync) ===== */
 *{margin:0;padding:0;-webkit-box-sizing:border-box;box-sizing:border-box}
 html,body{height:100%}
 body{
-  font:16px/1.4 "Segoe UI","SF Pro Display","Helvetica Neue",system-ui,sans-serif;
-  color:#ffd54f;
-  background:#1d103a;
-  background-image:linear-gradient(135deg,#140a29 0%,#2a1354 54%,#1b0e38 100%);
+  font:16px/1.45 "Segoe UI","Tahoma","SF Pro Display","Helvetica Neue",system-ui,sans-serif;
+  color:#f4effa;
+  background:#09070e radial-gradient(ellipse 80% 42% at 50% 0%,rgba(124,77,255,.22),rgba(19,12,29,.92) 55%,#07050b 100%) no-repeat fixed;
   min-height:100%;
   overflow-x:hidden;
 }
 .wrap{
   display:-webkit-box;display:-webkit-flex;display:flex;
   -webkit-flex-direction:column;flex-direction:column;
-  min-height:100vh;padding:1.4rem 2rem 2.8rem;padding-right:25rem;
+  min-height:100vh;padding:1.2rem 2rem 2.8rem;padding-right:25rem;
 }
+
+/* Brand Header (Unified Host Style) */
+.elmansy-banner{
+  width:min(860px,100%);
+  margin:0 auto .9rem;
+  padding:1.15rem 1.6rem 1.08rem;
+  text-align:center;
+  border-radius:26px;
+  background:rgba(21,15,33,.92);
+  border:1.5px solid rgba(196,176,255,.22);
+  color:#f4effa;
+}
+.elmansy-title-row{
+  display:-webkit-box;display:-webkit-flex;display:flex;
+  -webkit-align-items:center;align-items:center;
+  -webkit-justify-content:center;justify-content:center;
+  gap:.7rem;
+  flex-wrap:wrap;
+}
+.elmansy-title{
+  font-family:"Cairo","Segoe UI","Tahoma",system-ui,sans-serif;
+  font-size:2.65rem;
+  font-weight:900;
+  line-height:1.18;
+  color:#efe2be;
+  letter-spacing:0;
+}
+.elmansy-star{
+  color:#e7d4a5;
+  font-size:1.55rem;
+  line-height:1;
+}
+.elmansy-services{
+  margin-top:.42rem;
+  font-family:"Cairo","Segoe UI","Tahoma",system-ui,sans-serif;
+  font-size:1.08rem;
+  font-weight:800;
+  color:#c7bdd9;
+}
+.elmansy-contact-row{
+  margin-top:.5rem;
+  display:-webkit-box;display:-webkit-flex;display:flex;
+  -webkit-align-items:center;align-items:center;
+  -webkit-justify-content:center;justify-content:center;
+  gap:.5rem;
+  font-size:1.12rem;
+  font-weight:800;
+}
+.elmansy-paren{color:#e7d4a5;font-weight:900}
+.elmansy-phone{
+  color:#f6f1fc;
+  text-decoration:none;
+  font-family:"Consolas","Courier New",monospace;
+  letter-spacing:.04em;
+}
+.elmansy-ico{
+  display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;
+  -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
+  width:30px;height:30px;border-radius:9px;
+  text-decoration:none;
+  background:#120d1d;
+  border:1px solid rgba(196,176,255,.28);
+  color:#efe2be;
+  vertical-align:middle;
+}
+.elmansy-ico svg{width:16px;height:16px;display:block}
+.elmansy-ico-phone{color:#efe2be}
+.elmansy-ico-wa{background:rgba(155,126,240,.16);border-color:rgba(239,226,190,.55);color:#efe2be}
+.elmansy-fw-row{
+  margin-top:.56rem;
+  display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;
+  -webkit-align-items:center;align-items:center;
+  gap:.45rem;
+  padding:.32rem .95rem;
+  border-radius:999px;
+  background:#120d1d;
+  border:1.5px solid rgba(196,176,255,.22);
+  font-family:"Cairo","Segoe UI","Tahoma",system-ui,sans-serif;
+  font-size:.98rem;font-weight:800;color:#efe2be;
+}
+
 #splash{
   -webkit-box-flex:1;-webkit-flex:1 0 auto;flex:1 0 auto;
   display:-webkit-box;display:-webkit-flex;display:flex;
@@ -36,205 +119,250 @@ body{
 }
 .ver-pill{
   position:fixed;top:1rem;right:24.2rem;z-index:30;
-  padding:.38rem 1.05rem;border-radius:999px;background:#26124c;
-  border:2px solid #ffd54f;color:#ffd54f;font-size:1rem;font-weight:800;
-  letter-spacing:.02em;direction:ltr;unicode-bidi:bidi-override;
+  padding:.38rem 1.05rem;border-radius:999px;background:#161022;
+  border:1.5px solid rgba(196,176,255,.32);color:#efe4c8;font-size:1rem;font-weight:800;
+  letter-spacing:.02em;
 }
-.fw-range{display:inline-block;direction:ltr;unicode-bidi:bidi-override}
 #homeCard{
   width:min(860px,100%);margin:0 auto;padding:1.7rem 2.6rem 1.5rem;text-align:center;
-  background:linear-gradient(160deg,#25114a 0%,#351766 100%);
-  border:2px solid #6b3ec9;border-radius:26px;
+  background:rgba(21,15,33,.92);border:1.5px solid rgba(196,176,255,.22);border-radius:26px;
   display:-webkit-box;display:-webkit-flex;display:flex;
   -webkit-flex-direction:column;flex-direction:column;
 }
 .home-deco{text-align:center;margin-bottom:.9rem;-webkit-box-ordinal-group:0;order:-2}
 .home-title{
-  font-family:"Cairo","Tajawal","Noto Kufi Arabic",Tahoma,"Segoe UI",sans-serif;
-  font-size:3.25rem;font-weight:900;letter-spacing:0;line-height:1.2;color:#ffd54f;
+  font-size:3.5rem;font-weight:900;letter-spacing:0;line-height:1.12;color:#f6f1fc;
 }
-.brand-red{color:#ff3b3b}
-.home-contact-line{
-  display:-webkit-box;display:-webkit-flex;display:flex;
-  -webkit-flex-wrap:wrap;flex-wrap:wrap;
-  -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
-  gap:.45rem;margin-top:.34rem;font-size:1.18rem;font-weight:800;color:#ffd54f;
-}
-.services-text{color:#ffd54f;direction:rtl;unicode-bidi:isolate}
-.line-dash{color:#ffd54f;font-weight:900}
-.home-phone{
-  display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;
-  -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
-  gap:.42rem;color:#ffd54f;
-  direction:ltr;unicode-bidi:isolate;
-}
-.phone-paren{color:#ffd54f;font-weight:900}
-.phone-num{color:#ffd54f;letter-spacing:.04em}
-.contact-ico{
-  display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;
-  -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
-  width:1.95rem;height:1.95rem;border-radius:999px;text-decoration:none;
-  border:1.5px solid rgba(255,213,79,.75);background:#1b0c38;color:#ffd54f;
-}
-.contact-ico.wa{border-color:rgba(125,255,179,.75);color:#7dffb3}
-.home-fw{
-  display:-webkit-box;display:-webkit-flex;display:flex;
-  -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
-  gap:.45rem;margin-top:.32rem;font-size:1.5rem;font-weight:800;color:#f5f3ff;
-  direction:rtl;unicode-bidi:isolate;
-}
-.fw-star{color:#ffd54f;font-size:1.05rem;line-height:1}
+.home-title .wk{color:#e7d4a5;-webkit-text-fill-color:#e7d4a5}
 .home-div{
   display:-webkit-box;display:-webkit-flex;display:flex;
-  -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
-  margin:.7rem auto 0;color:#ffd54f;
+  -webkit-align-items:center;align-items:center;
+  -webkit-justify-content:center;justify-content:center;
+  margin:.7rem auto 0;color:#d6c49a;
 }
-.home-div i{display:block;width:150px;height:2px;background:linear-gradient(90deg,transparent,#ffd54f,transparent);border-radius:2px;margin:0 .5rem;opacity:.85}
+.home-div i{display:block;width:150px;height:1.5px;background:rgba(214,196,154,.55);border-radius:2px;margin:0 .5rem}
 .home-div .home-lock{display:block;width:26px;height:26px}
 .startrow{width:100%;max-width:36rem;margin:.4rem auto .7rem;-webkit-box-ordinal-group:0;order:-1}
 #run{
-  display:block;position:relative;width:100%;border:0;border-radius:999px;
-  background:linear-gradient(90deg,#ffd54f 0%,#c084fc 100%);
-  color:#190c33;font:inherit;font-size:2.25rem;font-weight:900;padding:1.05rem 3.4rem;letter-spacing:.01em;
+  display:block;position:relative;width:100%;border:0;border-radius:16px;
+  background:#b79cf6 linear-gradient(90deg,#9b7ef0 0%,#cbb7f7 52%,#efe2be 100%);
+  color:#150f21;font:inherit;font-size:2.1rem;font-weight:900;padding:1.05rem 3.4rem;letter-spacing:0;
   cursor:pointer;
 }
 #run:disabled{opacity:.75;cursor:default}
-button:focus,.mini:focus,a:focus{outline:3px solid #f3e8ff;outline-offset:2px}
+button:focus,.mini:focus,a:focus{outline:2px solid #efe2be;outline-offset:2px}
 .settings .mini{cursor:pointer}
-#run.retry{background:linear-gradient(90deg,#f59e0b 0%,#d946ef 100%);color:#fff}
-#sub{margin:.75rem 0 0;color:#e9d5ff;font-size:1.15rem;font-weight:700}
+#run.retry{background:#c5a4f5 linear-gradient(90deg,#8d6ce6 0%,#d7b88c 100%);color:#140e1f}
+#sub{margin:.75rem 0 0;color:#c7bdd9;font-size:1.12rem;font-weight:700}
 #homeInfo{
   width:min(860px,100%);margin:1rem auto 0;padding:1rem 1.6rem .95rem;text-align:center;
-  background:linear-gradient(160deg,#200f42 0%,#311561 100%);
-  border:2px solid #5b33ad;border-radius:22px;
+  background:rgba(21,15,33,.92);border:1.5px solid rgba(196,176,255,.22);border-radius:22px;
 }
 #homeInfo .label,#loaderInfo .label{
-  margin:0 0 .55rem;font-size:1.02rem;font-weight:800;letter-spacing:.14em;
-  text-transform:uppercase;color:#ffd54f;
+  margin:0 0 .55rem;font-size:1.02rem;font-weight:800;letter-spacing:0;
+  color:#e7d4a5;
 }
 .hi-row{
   display:-webkit-box;display:-webkit-flex;display:flex;
-  -webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-justify-content:center;justify-content:center;margin:-.3rem;
+  -webkit-flex-wrap:wrap;flex-wrap:wrap;
+  -webkit-justify-content:center;justify-content:center;margin:-.3rem;
 }
 .hi-chip{
-  margin:.35rem;padding:.5rem 1.15rem;border:1.5px solid #7c4dff;border-radius:999px;
-  background:#1b0c38;font-size:1.18rem;white-space:nowrap;
+  margin:.35rem;padding:.5rem 1.15rem;border:1.5px solid rgba(196,176,255,.22);border-radius:999px;
+  background:#120d1d;font-size:1.15rem;white-space:nowrap;
 }
-.hi-chip .k{color:#ffd54f;font-weight:800;margin-right:.45rem}
-.hi-chip b{color:#f5f3ff;font-weight:800}
-.hi-chip.ok{background:rgba(192,132,252,.18);border-color:#ffd54f}
-.hi-chip.ok .k,.hi-chip.ok b{color:#ffd54f}
-.hi-chip.off b{color:#c4b5fd}
+.hi-chip .k{color:#d8c498;font-weight:800;margin-left:.45rem}
+.hi-chip b{color:#f6f1fc;font-weight:800}
+.hi-br{-webkit-flex-basis:100%;flex-basis:100%;width:100%;height:0}
+.hi-chip.ok{background:rgba(155,126,240,.16);border-color:rgba(239,226,190,.65)}
+.hi-chip.ok .k,.hi-chip.ok b{color:#efe2be}
+.hi-chip.off b{color:#a89dbc}
 
+/* Loader */
 #loader{
   position:relative;width:100%;min-height:0;
   -webkit-box-flex:1;-webkit-flex:1 0 auto;flex:1 0 auto;
   padding:.4rem 0 1rem;
   display:-webkit-box;display:-webkit-flex;display:flex;
   -webkit-flex-direction:column;flex-direction:column;
-  -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
+  -webkit-align-items:center;align-items:center;
+  -webkit-justify-content:center;justify-content:center;
 }
 #loader .postjb-card{
   width:min(860px,100%);margin:0 auto;padding:1.6rem 2.6rem 1.5rem;text-align:center;
-  background:linear-gradient(160deg,#25114a 0%,#351766 100%);
-  border:2px solid #6b3ec9;border-radius:26px;
+  background:rgba(21,15,33,.92);border:1.5px solid rgba(196,176,255,.22);border-radius:26px;
 }
 #status.pill-run,#statusMsg .pill-run{
   display:block;width:100%;max-width:36rem;margin:.2rem auto .8rem;
-  border:0;border-radius:999px;
-  background:linear-gradient(90deg,#ffd54f 0%,#c084fc 100%);
-  color:#190c33;font-size:2.25rem;font-weight:900;padding:1.05rem 3.4rem;
+  border:0;border-radius:16px;
+  background:#b79cf6 linear-gradient(90deg,#9b7ef0 0%,#cbb7f7 52%,#efe2be 100%);
+  color:#150f21;font-size:2.1rem;font-weight:900;padding:1.05rem 3.4rem;
 }
 #status{display:none}
 body.running #status{display:block}
 #elapsedMsg{
-  margin:.7rem 0 .15rem;color:#ffd54f;font-weight:800;font-size:1.9rem;
+  margin:.7rem 0 .15rem;color:#efe2be;font-weight:800;font-size:1.9rem;
   letter-spacing:.04em;display:none;font-variant-numeric:tabular-nums;
 }
 body.done #elapsedMsg,body.fail #elapsedMsg{display:block}
-#msg{display:none;margin:.1rem auto .55rem;font-size:1.9rem;font-weight:800;letter-spacing:.06em}
-#msg.ok{color:#ffd54f}
+#msg{display:none;margin:.1rem auto .55rem;font-size:1.9rem;font-weight:800;letter-spacing:.04em}
+#msg.ok{color:#efe2be}
 #msg.bad{color:#ff8a8a}
 #successMsg,#failMsg{display:none;margin:.1rem auto .55rem;font-size:1.15rem;font-weight:800}
 #successMsg{
-  width:100%;max-width:36rem;border:0;border-radius:999px;
-  background:linear-gradient(90deg,#ffd54f 0%,#c084fc 100%);
-  color:#190c33;font-size:2.35rem;font-weight:900;letter-spacing:.02em;
-  padding:1rem 3.4rem;margin:.2rem auto .1rem;text-align:center;
+  width:100%;max-width:36rem;border:0;border-radius:16px;
+  background:#b79cf6 linear-gradient(90deg,#9b7ef0 0%,#cbb7f7 52%,#efe2be 100%);
+  color:#150f21;font-size:2.25rem;font-weight:900;letter-spacing:0;
+  padding:1rem 3.4rem;margin:.2rem auto .1rem;
+  text-align:center;
 }
 #failMsg{
   padding:.55rem 1.2rem;border-radius:999px;
-  background:rgba(248,113,113,.18);border:1px solid rgba(248,113,113,.45);color:#ffb4b4;
+  background:rgba(248,113,113,.16);border:1px solid rgba(248,113,113,.45);
+  color:#ffb4b4;
 }
 body.done #status,body.fail #status{display:none!important}
 body.done #msg,body.done #successMsg{display:block}
 body.fail #msg,body.fail #failMsg{display:block}
 #loaderInfo{
   width:min(860px,100%);margin:1rem auto 0;padding:1rem 1.6rem .95rem;text-align:center;
-  background:linear-gradient(160deg,#200f42 0%,#311561 100%);
-  border:2px solid #5b33ad;border-radius:22px;
+  background:rgba(21,15,33,.92);border:1.5px solid rgba(196,176,255,.22);border-radius:22px;
 }
 #loaderInfo .label + .hi-row + .label{margin-top:.55rem}
 
+/* ===== UI: options rail ===== */
 .settings{
   position:fixed;top:0;right:0;bottom:0;width:23rem;z-index:40;
   overflow-y:auto;padding:1.35rem 1.25rem 1.8rem;text-align:right;
-  background:linear-gradient(180deg,#241047 0%,#180b30 100%);
-  border-left:1px solid rgba(192,132,252,.35);
+  background:#120d1d;
+  border-left:1px solid rgba(196,176,255,.2);
 }
-.settings .label{margin:0 0 .85rem;font-size:1.15rem;font-weight:800;color:#ffd54f;letter-spacing:.01em}
-.settings .label.slim{margin:1.15rem 0 .45rem;font-size:.92rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#ffd54f}
-.settings .hint{color:#e9d5ff;opacity:.92;font-size:.95rem;font-weight:700;margin:.45rem 0 0}
+.settings .label{margin:0 0 .85rem;font-size:1.15rem;font-weight:800;color:#e7d4a5}
+.settings .label.slim{margin:1.15rem 0 .45rem;font-size:.92rem;font-weight:800;color:#d8c498}
+.settings .hint{color:#b7adc9;opacity:.95;font-size:.95rem;font-weight:700;margin:.45rem 0 0}
 .settings .opt{
   display:block;width:100%;min-height:3.3rem;padding:.85rem 1rem;margin:0;
-  border-radius:14px;text-align:center;font:inherit;cursor:default;
-  background:linear-gradient(135deg,rgba(192,132,252,.18),rgba(255,213,79,.1));
-  border:1.5px solid #ffd54f;color:#ffd54f;
+  border-radius:16px;text-align:center;font:inherit;cursor:default;
+  background:rgba(155,126,240,.11);border:1.5px solid rgba(239,226,190,.55);
+  color:#efe2be;
 }
 .settings .opt .t{display:block;font-size:1.05rem;font-weight:800}
-.settings .opt .d{display:block;font-size:.92rem;color:#e9d5ff;margin-top:.2rem;font-weight:700}
+.settings .opt .d{display:block;font-size:.92rem;color:#c7bdd9;margin-top:.2rem;font-weight:700}
+.settings .chip-row{margin:.35rem 0 0}
 .settings .mini{
-  display:inline-block;margin:.25rem .25rem 0 0;padding:.45rem .75rem;border-radius:999px;
-  background:#2d1559;border:1.5px solid #7c4dff;color:#ffd54f;font-weight:800;font-size:.95rem;
+  display:inline-block;margin:.25rem 0 0 .25rem;padding:.45rem .75rem;border-radius:999px;
+  background:#1a1329;border:1.5px solid rgba(196,176,255,.24);color:#efe2be;font-weight:800;font-size:.92rem;
+}
+.settings .mini.on{background:#efe2be;color:#150f21;border-color:#efe2be}
+
+.brand-card{
+  margin-top:1.15rem;padding:.9rem 1rem;border-radius:16px;
+  background:#0d0915;border:1px solid rgba(196,176,255,.16);
+}
+.brand-card .b-name{font-size:1rem;font-weight:800;color:#efe2be}
+.brand-card .b-sub{font-size:.86rem;color:#b7adc9;margin-top:.2rem}
+.brand-card .b-phone{
+  display:inline-block;margin-top:.45rem;direction:ltr;unicode-bidi:embed;
+  font-family:"Consolas","Courier New",monospace;font-size:.92rem;font-weight:700;color:#d6c49a;
 }
 
 #footer{
   position:fixed;left:0;right:23rem;bottom:.7rem;margin:0;padding:0;z-index:2;
-  text-align:center;color:#ffd54f;font-size:1rem;font-weight:800;pointer-events:none;
+  text-align:center;color:#b7adc9;font-size:.92rem;font-weight:700;pointer-events:none;
 }
-#footer .footer-red{color:#ff3b3b;font-weight:900}
-#footer a{pointer-events:auto;color:#ffd54f;text-decoration:none}
+#footer a{pointer-events:auto;color:#efe2be;text-decoration:none}
 #footer b{font-weight:800}
 
 #wrap,#out,#state,#ramBox,#spin{display:none!important}
 body.running #splash,body.done #splash,body.fail #splash{display:none!important}
 body.running #loader,body.done #loader,body.fail #loader{display:-webkit-box;display:-webkit-flex;display:flex}
 
+/* ===== UI: narrow screens - brand header stays at top, options move below main card ===== */
 @media (max-width:1100px){
-  .wrap{padding:1.1rem 1.4rem 1.4rem}
-  .settings{position:static;width:min(860px,100%);margin:1rem auto 0;border:2px solid #6b3ec9;border-radius:22px}
-  .ver-pill{right:1rem}
-  #footer{position:static;margin-top:1rem}
-  .home-title{font-size:2.3rem}
+  .wrap{padding:1rem 1.2rem 1.4rem}
+  .ver-pill{display:none}
+  .elmansy-banner{
+    -webkit-box-ordinal-group:-2;order:-2;
+    margin:0 auto .85rem;border-radius:18px;
+  }
+  .elmansy-title{font-size:1.95rem}
+  .elmansy-star{font-size:1.2rem}
+  .elmansy-services{font-size:.9rem}
+  .elmansy-contact-row{font-size:.98rem}
+  #splash{
+    -webkit-box-ordinal-group:-1;order:-1;
+    -webkit-box-flex:0;-webkit-flex:0 0 auto;flex:0 0 auto;
+  }
+  #loader{
+    -webkit-box-ordinal-group:0;order:0;
+    -webkit-box-flex:0;-webkit-flex:0 0 auto;flex:0 0 auto;
+  }
+  .settings{
+    -webkit-box-ordinal-group:1;order:1;
+    position:static;width:min(860px,100%);margin:1rem auto 0;
+    border:1.5px solid rgba(196,176,255,.22);border-radius:22px;
+    padding:1.05rem 1.2rem 1.15rem;
+  }
+  .settings .brand-card{display:none}
+  #footer{
+    -webkit-box-ordinal-group:2;order:2;
+    position:static;margin-top:1rem;
+  }
+  .home-title{font-size:2.4rem}
+}
+
+/* ===== UI: large TVs (1080p) ===== */
+@media (min-width:1500px) and (min-height:781px){
+  .brand-header,#homeCard,#homeInfo,#loader .postjb-card,#loaderInfo{width:min(1040px,100%)} .elmansy-banner{width:min(1040px,100%)}
+  #homeCard{padding:2.1rem 3rem 1.9rem}
+  #loader .postjb-card{padding:1.9rem 3rem 1.8rem}
+  .home-title{font-size:4.1rem}
+  .home-div i{width:180px}
+  .startrow,#status.pill-run,#statusMsg .pill-run,#successMsg{max-width:42rem}
+  #run,#status.pill-run,#statusMsg .pill-run{font-size:2.4rem;padding:1.2rem 3.6rem}
+  #successMsg{font-size:2.5rem;padding:1.15rem 3.6rem}
+  #elapsedMsg,#msg{font-size:2.1rem}
+  .hi-chip{font-size:1.3rem;padding:.58rem 1.3rem}
+  .rstep{font-size:1.12rem;padding:.45rem 1.1rem}
+}
+
+/* ===== UI: short TV screens ===== */
+@media (min-width:1101px) and (max-height:780px){
+  .wrap{padding-top:1rem;padding-bottom:2.4rem}
+  #homeCard{padding:1.35rem 2.4rem 1.2rem}
+  #loader .postjb-card{padding:1.15rem 2.4rem 1.1rem}
+  .home-deco{margin-bottom:.65rem}
+  .home-title{font-size:3.2rem}
+  .home-div{margin-top:.5rem}
+  .startrow{margin:.25rem auto .5rem}
+  #run{font-size:2rem;padding:.85rem 3.4rem}
+  #sub{margin-top:.55rem}
+  #homeInfo,#loaderInfo{margin-top:.8rem;padding:.8rem 1.6rem .75rem}
+  #status.pill-run,#statusMsg .pill-run{font-size:2rem;padding:.8rem 3.4rem;margin:.1rem auto .6rem}
+  #successMsg{font-size:2.05rem;padding:.75rem 3.4rem}
+  #elapsedMsg{font-size:1.7rem;margin:.5rem 0 .1rem}
+  #msg{font-size:1.7rem;margin:.05rem auto .4rem}
+  .rstep{padding:.3rem .85rem;font-size:.98rem}
 }
 
 .recent-head{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;gap:.5rem;margin:1.15rem 0 .45rem}
 .recent-head .label.slim{margin:0}
 .recent-head .mini{cursor:pointer;-webkit-user-select:none;user-select:none}
 .history{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;gap:0;margin:.35rem 0 0}
-.hrow{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;padding:.42rem 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.92rem}
+.hrow{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;padding:.42rem 0;border-bottom:1px solid rgba(196,176,255,.1);font-size:.92rem}
 .hrow:last-child{border:0}
-.hrow .ok{color:#7dffb3}.hrow .fail{color:#ff8a8a}
+.hrow .ok{color:#7dffb3}.hrow .fail{color:#ff8a8a}.hrow .hang{color:#efe2be}
 .hrow .hmeta{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;gap:.1rem;min-width:0}
-.hrow .hdate{display:block;font-weight:600;color:#d8b4fe;font-variant-numeric:tabular-nums;font-size:.82rem}
+.hrow .hdate{display:block;font-weight:600;color:#b7adc9;font-variant-numeric:tabular-nums;font-size:.82rem}
 .hrow .hdur{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:800}
-#historyEmpty{margin:.35rem 0 0;color:#d8b4fe;font-size:.9rem}
+#historyEmpty{margin:.35rem 0 0;color:#b7adc9;font-size:.9rem}
 #historyEmpty[hidden]{display:none!important}
+.settings .mini.model-pick.on{background:#efe2be;color:#150f21;border-color:#efe2be}
 #runSteps{display:none}
 body.running #runSteps,body.done #runSteps{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center;-webkit-flex-wrap:wrap;flex-wrap:wrap;gap:.6rem;margin:.3rem 0 0}
 body.fail #runSteps{display:none!important}
-.rstep{padding:.38rem .95rem;border-radius:999px;font-size:1.02rem;font-weight:700;border:1px solid rgba(216,180,254,.35);color:#e9d5ff;background:rgba(45,21,89,.65)}
-.rstep.active{border-color:#ffd54f;color:#ffd54f;background:#351766;font-weight:700}
+.rstep{padding:.38rem .95rem;border-radius:999px;font-size:1.02rem;font-weight:700;border:1px solid rgba(196,176,255,.22);color:#c7bdd9;background:#120d1d}
+.rstep.active{border-color:#efe2be;color:#efe2be;background:rgba(155,126,240,.18);font-weight:700}
 .rstep.done{border-color:#5fe39a;color:#5fe39a;background:rgba(20,90,55,.45)}
 </style>
 </head>
@@ -258,58 +386,67 @@ window.jailbreakSuccess = function () {
   try { document.body.className = 'done'; } catch (e2) {}
 };
 </script>
-<script>try{document.title='المنسي لخدمات البلايستيشن | تعديلة إصدارات 9.00 - 14.05';}catch(e){}</script>
+<script>try{document.title='تعديل PS4 من 9.00 إلى 14.05 — المنسي لخدمات البلايستيشن والموبايل';}catch(e){}</script>
 <div class="wrap">
-  <div class="ver-pill" id="appVer">14.05 - 9.00</div>
+  <div class="ver-pill" id="appVer">9.00 - 14.05</div>
+
+  <header class="elmansy-banner" aria-label="هوية المنسي لخدمات البلايستيشن">
+    <div class="elmansy-title-row">
+      <span class="elmansy-star" aria-hidden="true">★</span>
+      <h1 class="elmansy-title">المنسي لخدمات البلايستيشن</h1>
+      <span class="elmansy-star" aria-hidden="true">★</span>
+    </div>
+    <p class="elmansy-services">(بيع - صيانة - دعم - تنزيل ألعاب)</p>
+    <div class="elmansy-contact-row">
+      <span class="elmansy-paren">(</span>
+      <a class="elmansy-phone" href="tel:01065670546" dir="ltr">01065670546</a>
+      <a class="elmansy-ico elmansy-ico-phone" href="tel:01065670546" aria-label="اتصال هاتفي" title="اتصال هاتفي">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+      </a>
+      <a class="elmansy-ico elmansy-ico-wa" href="https://wa.me/201065670546" target="_blank" rel="noopener" aria-label="واتساب" title="واتساب">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          <path d="M9.5 8.8c.2-.4.5-.4.8-.4h.6c.2 0 .4.1.5.3l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.1-.2.3-.1.5.3.6.8 1.2 1.4 1.7.5.4 1.1.8 1.7 1 .2.1.4 0 .5-.1l.5-.5c.2-.2.4-.2.6-.1l1.5.7c.2.1.3.3.3.5v.5c0 .3-.1.6-.4.8-.4.3-1 .5-1.6.4-1.3-.2-2.7-.9-4-2.1-1.2-1.2-1.9-2.5-2.2-3.9-.1-.6.1-1.2.4-1.6z"/>
+        </svg>
+      </a>
+      <span class="elmansy-paren">)</span>
+    </div>
+    <div class="elmansy-fw-row">
+      <span class="elmansy-fw-badge" aria-hidden="true">🔒</span>
+      <span class="elmansy-fw-text">تعديل إصدارات <span dir="ltr">9.00 - 14.05</span></span>
+    </div>
+  </header>
 
   <div id="splash" aria-hidden="false">
     <main class="main">
       <section class="hero card home-panel" id="homeCard">
         <div class="home-deco" aria-hidden="true">
-          <div class="home-title">★ <span class="brand-red">المنسي لخدمات البلايستيشن</span> ★</div>
-          <div class="home-contact-line" id="homePhone">
-            <span class="services-text">(بيع - صيانة - دعم - تنزيل ألعاب)</span>
-            <span class="line-dash">-</span>
-            <span class="home-phone">
-              <span class="phone-paren">(</span>
-              <span class="phone-num">01065670546</span>
-              <a class="contact-ico" href="tel:01065670546" aria-label="اتصال">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
-              </a>
-              <a class="contact-ico wa" href="https://wa.me/201065670546" target="_blank" rel="noopener" aria-label="واتساب">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                  <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.85 11.85 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.9 0-3.18-1.24-6.17-3.47-8.44zM12.08 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.51-5.27c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.43 9.89-9.88 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.12 4.52.72.31 1.28.5 1.71.64.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-                </svg>
-              </a>
-              <span class="phone-paren">)</span>
-            </span>
-          </div>
-          <div class="home-fw" id="homeFwLabel"><span class="fw-star">★</span><span>تعديلة إصدارات</span><span class="fw-range">14.05 - 9.00</span><span class="fw-star">★</span></div>
+          <div class="home-title">تعديل <span class="wk">PS4</span> من 9.00 إلى 14.05</div>
           <div class="home-div">
             <i></i>
             <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-              <rect x="4.5" y="10.5" width="15" height="11" rx="2.5" fill="#ffd54f"/>
-              <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="#ffd54f" stroke-width="2.2" stroke-linecap="round"/>
-              <circle cx="12" cy="15.3" r="1.6" fill="#25114a"/>
-              <rect x="11.3" y="15.8" width="1.4" height="3" rx=".7" fill="#25114a"/>
+              <rect x="4.5" y="10.5" width="15" height="11" rx="2.5" fill="#efe2be"/>
+              <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="#efe2be" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="12" cy="15.3" r="1.6" fill="#150f21"/>
+              <rect x="11.3" y="15.8" width="1.4" height="3" rx=".7" fill="#150f21"/>
             </svg>
             <i></i>
           </div>
         </div>
         <div class="startrow">
-          <button id="run" type="button">ابدأ</button>
+          <button id="run" type="button">ابدأ التعديل</button>
         </div>
-        <p id="sub" aria-live="polite">اضغط ابدأ عندما تكون جاهزاً</p>
+        <p id="sub" aria-live="polite">اضغط «ابدأ التعديل» عندما تكون جاهزًا</p>
       </section>
 
-      <section class="card home-info" id="homeInfo" aria-label="معلومات الجهاز">
-        <p class="label">الجهاز</p>
+      <section class="card home-info" id="homeInfo" aria-label="بيانات الجهاز">
+        <p class="label">بيانات الجهاز</p>
         <div class="hi-row">
           <div class="hi-chip"><span class="k">الموديل</span><b id="hiModel">-</b></div>
           <div class="hi-chip"><span class="k">الإصدار</span><b id="hiFw">-</b></div>
-          <div class="hi-chip"><span class="k">السلسلة</span><b id="hiChain">-</b></div>
+          <div class="hi-chip"><span class="k">المسار</span><b id="hiChain">-</b></div>
         </div>
       </section>
     </main>
@@ -318,34 +455,14 @@ window.jailbreakSuccess = function () {
   <main id="loader" hidden>
     <section class="hero card center postjb-card home-panel">
       <div class="home-deco" aria-hidden="true">
-        <div class="home-title" id="titleMsg">★ <span class="brand-red">المنسي لخدمات البلايستيشن</span> ★</div>
-        <div class="home-contact-line" id="loaderPhone">
-          <span class="services-text">(بيع - صيانة - دعم - تنزيل ألعاب)</span>
-          <span class="line-dash">-</span>
-          <span class="home-phone">
-            <span class="phone-paren">(</span>
-            <span class="phone-num">01065670546</span>
-            <a class="contact-ico" href="tel:01065670546" aria-label="اتصال">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-            </a>
-            <a class="contact-ico wa" href="https://wa.me/201065670546" target="_blank" rel="noopener" aria-label="واتساب">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.85 11.85 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.9 0-3.18-1.24-6.17-3.47-8.44zM12.08 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.51-5.27c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.43 9.89-9.88 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.12 4.52.72.31 1.28.5 1.71.64.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-              </svg>
-            </a>
-            <span class="phone-paren">)</span>
-          </span>
-        </div>
-        <div class="home-fw" id="loaderFwLabel"><span class="fw-star">★</span><span>تعديلة إصدارات</span><span class="fw-range">14.05 - 9.00</span><span class="fw-star">★</span></div>
+        <div class="home-title" id="titleMsg">تعديل <span class="wk">PS4</span> من 9.00 إلى 14.05</div>
         <div class="home-div">
           <i></i>
           <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-            <rect x="4.5" y="10.5" width="15" height="11" rx="2.5" fill="#ffd54f"/>
-            <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="#ffd54f" stroke-width="2.2" stroke-linecap="round"/>
-            <circle cx="12" cy="15.3" r="1.6" fill="#25114a"/>
-            <rect x="11.3" y="15.8" width="1.4" height="3" rx=".7" fill="#25114a"/>
+            <rect x="4.5" y="10.5" width="15" height="11" rx="2.5" fill="#efe2be"/>
+            <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="#efe2be" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="12" cy="15.3" r="1.6" fill="#150f21"/>
+            <rect x="11.3" y="15.8" width="1.4" height="3" rx=".7" fill="#150f21"/>
           </svg>
           <i></i>
         </div>
@@ -353,46 +470,54 @@ window.jailbreakSuccess = function () {
       <p class="pill-run" id="status" aria-live="polite">جاري التجهيز...</p>
       <div id="runSteps" aria-label="مراحل التنفيذ">
         <span class="rstep" data-step="1">1. التجهيز</span>
-        <span class="rstep" data-step="2">2. التعديل</span>
-        <span class="rstep" data-step="3">3. تم</span>
+        <span class="rstep" data-step="2">2. التنفيذ</span>
+        <span class="rstep" data-step="3">3. اكتمل</span>
       </div>
-      <p id="elapsedMsg">0s</p>
+      <p id="elapsedMsg">0 ث</p>
       <p id="msg" aria-live="polite">تم</p>
       <div id="successMsg" aria-live="polite">تم التعديل بنجاح</div>
-      <div id="failMsg" aria-live="polite">فشل التعديل - حدّث الصفحة وحاول مرة أخرى</div>
+      <div id="failMsg" aria-live="polite">تعذر التعديل — حدّث الصفحة وحاول مرة أخرى</div>
     </section>
 
-    <section class="card postjb-info" id="loaderInfo" aria-label="البايلودات والجهاز">
-      <p class="label">البايلودات</p>
+    <section class="card postjb-info" id="loaderInfo" aria-label="الأدوات والجهاز">
+      <p class="label">الأدوات</p>
       <div id="payloadList" class="hi-row">
         <div id="plGoldhen" class="hi-chip off"><span class="k">GoldHEN</span><b id="plGoldhenTag">انتظار</b></div>
       </div>
-      <p class="label">الجهاز</p>
+      <p class="label">بيانات الجهاز</p>
       <div class="hi-row postjb-meta">
         <div class="hi-chip"><span class="k">الموديل</span><b id="ldModel">-</b></div>
         <div class="hi-chip"><span class="k">الإصدار</span><b id="ldFw">-</b></div>
-        <div class="hi-chip"><span class="k">السلسلة</span><b id="ldChain">-</b></div>
+        <div class="hi-chip"><span class="k">المسار</span><b id="ldChain">-</b></div>
       </div>
     </section>
   </main>
 
   <section class="settings card" id="settingsPanel" aria-label="الخيارات">
-    <p class="label">الخيارات</p>
-    <p class="label slim">البايلود</p>
+    <p class="label slim" style="text-align:center">الأداة</p>
     <div class="opt" id="payloadTile">
       <span class="t">GoldHEN</span>
       <span class="d" id="payloadVer">v2.4b19</span>
     </div>
-    <p class="hint" id="payloadHint">GoldHEN لإصدار <span class="fw-range">14.05 - 9.00</span></p>
+    <p class="hint" id="payloadHint">GoldHEN لإصدارات 9.00 - 14.05</p>
+
     <div class="recent-head">
-      <p class="label slim">المحاولات الأخيرة</p>
+      <p class="label slim">السجل الأخير</p>
       <span class="mini" id="historyClear" tabindex="0" role="button">مسح السجل</span>
     </div>
     <div id="historyList" class="history"></div>
     <p class="hint" id="historyEmpty">لا توجد محاولات بعد</p>
+
+    <div class="brand-card">
+      <div class="b-name">المنسي لخدمات البلايستيشن والموبايل</div>
+      <div class="b-sub">م. محمد المنسي — بيع • صيانة • ألعاب</div>
+      <span class="b-phone">01062006905</span>
+    </div>
   </section>
 
-  <footer id="footer"><b><span class="footer-red">تمت بواسطة م. محمد المنسي</span> - <a href="https://github.com/X-F1REBALL-X" target="_blank" rel="noopener">X-F1REBALL-X</a></b></footer>
+  <footer id="footer">
+    <b>المنسي لخدمات البلايستيشن والموبايل • م. محمد المنسي • <span dir="ltr">01062006905</span></b>
+  </footer>
 </div>
 
 <div id="wrap" style="display:none"><div id="state"></div><div id="out"></div></div>
@@ -448,7 +573,7 @@ window.jailbreakSuccess = function () {
   var HISTORY_KEY = 'ps4jb-run-history';
   function formatElapsed(ms) {
     var sec = Math.floor(Math.max(0, +ms) / 1000);
-    return sec + 'ث';
+    return sec + ' ث';
   }
   function formatLocalDateTime(ms) {
     var d = new Date(typeof ms === 'number' ? ms : Date.now());
@@ -522,7 +647,7 @@ window.jailbreakSuccess = function () {
       elapsedStart = 0;
       if (elapsedTimer) { clearInterval(elapsedTimer); elapsedTimer = 0; }
       startElapsed();
-      if (statusEl) statusEl.textContent = 'برجاء الانتظار...';
+      if (statusEl) statusEl.textContent = 'يرجى الانتظار...';
       setRunStep(2);
     } catch (e) {}
   };
@@ -852,12 +977,17 @@ window.jailbreakSuccess = function () {
     setText('ldFw', fw);
     setText('ldChain', CHAIN);
     if (fw && fw !== '-') {
-      setText('appVer', '14.05 - 9.00');
+      setText('appVer', '9.00 - 14.05');
+      var ht = document.querySelector('.home-title');
+      if (ht) ht.innerHTML = 'تعديل <span class="wk">PS4</span> إصدار ' + fw;
+      var tm = document.getElementById('titleMsg');
+      if (tm) tm.innerHTML = 'تعديل <span class="wk">PS4</span> إصدار ' + fw;
       var ph = document.getElementById('payloadHint');
-      if (ph) ph.innerHTML = 'GoldHEN لإصدار <span class="fw-range">14.05 - 9.00</span> (' + fw + ')';
+      if (ph) ph.textContent = 'GoldHEN لإصدار ' + fw;
     }
   }
   detectInfo();
+
   renderHistory();
 
   (function detectIp() {
@@ -865,7 +995,9 @@ window.jailbreakSuccess = function () {
     var RTC = window.RTCPeerConnection || window.webkitRTCPeerConnection;
     if (!RTC) return;
     var pc;
-    try { pc = new RTC({ iceServers: [] }); } catch (e) { return; }
+    try {
+      pc = new RTC({ iceServers: [] });
+    } catch (e) { return; }
     function take(c) {
       if (!c) return;
       var m = /([0-9]{1,3}(?:\.[0-9]{1,3}){3})/.exec(c);
@@ -918,9 +1050,15 @@ window.jailbreakSuccess = function () {
     try { sessionStorage.removeItem(KEY); } catch (e) {}
     try { sessionStorage.removeItem(COUNT); } catch (e) {}
   }
-  function markStarted() { try { sessionStorage.setItem(KEY, '1'); } catch (e) {} }
-  function wasStarted() { try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
-  function autoCount() { try { return parseInt(sessionStorage.getItem(COUNT) || '0', 10) || 0; } catch (e) { return 0; } }
+  function markStarted() {
+    try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
+  }
+  function wasStarted() {
+    try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; }
+  }
+  function autoCount() {
+    try { return parseInt(sessionStorage.getItem(COUNT) || '0', 10) || 0; } catch (e) { return 0; }
+  }
   function bumpAuto() {
     var n = autoCount() + 1;
     try { sessionStorage.setItem(COUNT, String(n)); } catch (e) {}
@@ -928,10 +1066,10 @@ window.jailbreakSuccess = function () {
   }
   function applyRetryStyle() {
     if (!wasStarted()) return;
-    b.textContent = 'إعادة تلقائية';
+    b.textContent = 'إعادة المحاولة';
     b.className = 'retry';
     var sub = document.getElementById('sub');
-    if (sub) sub.textContent = 'اضغط إعادة تلقائية عندما تكون جاهزاً';
+    if (sub) sub.textContent = 'اضغط «إعادة المحاولة» عندما تكون جاهزًا';
     detectInfo();
   }
   window.__fbShowRetry = function () { applyRetryStyle(); };
@@ -1026,6 +1164,7 @@ window.jailbreakSuccess = function () {
 
   b.onclick = function () {
     try { if (sessionStorage.getItem('fb_jb_done') === '1') { var s=document.getElementById('sub'); if (s) s.textContent='تم التعديل بالفعل في هذه الجلسة. أغلق المتصفح لإعادة المحاولة.'; return; } } catch (e) {}
+
     if (b.disabled) return;
     try { sessionStorage.setItem(COUNT, '0'); } catch (e) {}
     markStarted();
@@ -1122,15 +1261,15 @@ window.jailbreakSuccess = function () {
       var el = document.getElementById('sub');
       if (el) el.textContent = t;
     }
-    ac.addEventListener('downloading', function () { setSub('جاري تحميل ملفات الأوفلاين...'); }, false);
+    ac.addEventListener('downloading', function () { setSub('جاري حفظ ملفات الأوفلاين...'); }, false);
     ac.addEventListener('progress', function (e) {
-      if (e && e.total) setSub('جاري حفظ الكاش ' + Math.round(e.loaded / e.total * 100) + '%...');
+      if (e && e.total) setSub('جاري الحفظ ' + Math.round(e.loaded / e.total * 100) + '%...');
     }, false);
-    ac.addEventListener('cached', function () { setSub('تم حفظ الكاش أوفلاين - اضغط ابدأ'); }, false);
-    ac.addEventListener('noupdate', function () { setSub('الكاش جاهز للأوفلاين - اضغط ابدأ'); }, false);
+    ac.addEventListener('cached', function () { setSub('تم الحفظ أوفلاين — اضغط «ابدأ التعديل»'); }, false);
+    ac.addEventListener('noupdate', function () { setSub('الكاش جاهز — اضغط «ابدأ التعديل»'); }, false);
     ac.addEventListener('updateready', function () {
       try { ac.swapCache(); } catch (e) {}
-      setSub('تم تحديث الكاش - جاري إعادة التحميل...');
+      setSub('تم تحديث الكاش — جاري إعادة التحميل...');
       setTimeout(function () { window.location.reload(); }, 500);
     }, false);
   })();
