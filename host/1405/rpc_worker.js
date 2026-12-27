@@ -1,5 +1,4 @@
 "use strict";
-/* المنسي لخدمات البلايستيشن والموبايل — م. محمد المنسي (01065670546) */
 
 let marker_arr = new Uint32Array(new ArrayBuffer(0x10));
 const transfer = [];
