@@ -686,6 +686,62 @@ body.fail #runSteps{display:none!important}
  #loaderInfo{margin-top:.35rem!important;padding:.5rem .9rem!important}
 }
 
+
+/* Elmansy compact Arabic layout: keep the complete running panel in view */
+.elmansy-services{display:inline-block;margin:.12rem .45rem 0 0;font-size:.88rem;vertical-align:middle}
+.elmansy-contact-row{display:inline-flex;margin:.12rem 0 0;gap:.28rem;font-size:.9rem;vertical-align:middle}
+.elmansy-ico{width:25px;height:25px}
+.elmansy-ico svg{width:14px;height:14px}
+.elmansy-banner{padding:.85rem 1.15rem}
+.home-title{font-size:2.05rem;line-height:1.08}
+.home-div{margin:.35rem auto 0}
+.home-div .home-lock{width:21px;height:21px}
+#homeCard{padding:1rem 1.5rem .85rem}
+.home-deco{margin-bottom:.35rem}
+.startrow{max-width:25rem;margin:.15rem auto .3rem}
+#b{font-size:1.35rem!important;padding:.55rem 1.8rem!important}
+#sub{margin:.25rem 0 0;font-size:.88rem}
+#loader .postjb-card{padding:.8rem 1.25rem .75rem}
+#loader .home-title{font-size:1.85rem}
+#loader .home-div{margin:.25rem auto 0}
+#status.pill-run{font-size:1.05rem;padding:.42rem 1.4rem;margin:.15rem auto .35rem}
+#runSteps{margin:.2rem auto .3rem}
+#dbgStage{display:none;margin:.35rem auto 0;padding:.4rem .8rem;max-width:500px;font-size:.88rem;line-height:1.25}
+body.running #dbgStage,body.done #dbgStage{display:block}
+.st-row{padding:.04rem 0}
+.st-note{margin:.25rem 0 0;padding-top:.25rem;font-size:.78rem;line-height:1.25}
+#elapsedMsg{margin:.15rem 0;font-size:.85rem}
+#loaderInfo{
+  display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:.35rem;
+  width:min(860px,100%);margin:.45rem auto 0;padding:.45rem .6rem;
+}
+#loaderInfo>.label{display:none}
+#loaderInfo #payloadList,#loaderInfo .postjb-meta{
+  display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:.15rem;margin:0;
+}
+#loaderInfo .hi-chip{margin:.08rem;padding:.28rem .62rem;font-size:.82rem}
+#loaderInfo .hi-chip .k{margin-right:.2rem}
+#loaderInfo .hi-chip b{font-size:.82rem}
+#loaderInfo .hi-br{display:none}
+#footer{display:none!important}
+.settings .label.slim{letter-spacing:0;text-transform:none}
+@media (max-width:1100px){
+  .elmansy-banner{padding:.65rem .8rem}
+  .elmansy-title{font-size:1.45rem}
+  .elmansy-services,.elmansy-contact-row{font-size:.76rem}
+  #loaderInfo{overflow:hidden;gap:.12rem;padding:.35rem .25rem}
+  #loaderInfo .hi-chip{padding:.24rem .38rem;font-size:.7rem}
+  #loaderInfo .hi-chip .k,#loaderInfo .hi-chip b{font-size:.7rem}
+}
+@media (min-width:1101px) and (max-height:780px){
+  .wrap{padding-top:.45rem;padding-bottom:.8rem}
+  .elmansy-banner{padding:.55rem .9rem;margin-bottom:.45rem}
+  .home-title,#loader .home-title{font-size:1.75rem}
+  #homeCard,#loader .postjb-card{padding:.65rem 1.1rem}
+  #loaderInfo{margin-top:.3rem;padding:.3rem .45rem}
+  #dbgStage{padding:.3rem .7rem}
+}
+
 </style>
 </head>
 <body>
@@ -776,17 +832,17 @@ body.fail #runSteps{display:none!important}
         <span class="rstep" data-step="2">2. التنفيذ</span>
         <span class="rstep" data-step="3">3. اكتمل</span>
       </div>
-      <div id="dbgStage" aria-live="polite"><div class="st-row" data-st="0"><span class="st-l"><span class="st-ic">&#9675;</span><span>Loading WebKit</span></span></div><div class="st-row" data-st="1"><span class="st-l"><span class="st-ic">&#9675;</span><span>Preparing memory</span></span></div><div class="st-row" data-st="2"><span class="st-l"><span class="st-ic">&#9675;</span><span>ابدأ التعديلing worker</span></span></div><div class="st-row" data-st="3"><span class="st-l"><span class="st-ic">&#9675;</span><span>Scanning memory</span></span></div><div class="st-row" data-st="4"><span class="st-l"><span class="st-ic">&#9675;</span><span>Setting up kernel</span></span></div><div class="st-row" data-st="5"><span class="st-l"><span class="st-ic">&#9675;</span><span>Loading GoldHEN</span></span></div><div class="st-note">Tip: After caching this page, exit and turn off internet for 7-9s. Online takes 83s.</div></div>
+      <div id="dbgStage" aria-live="polite"><div class="st-row" data-st="0"><span class="st-l"><span class="st-ic">&#9675;</span><span>تهيئة متصفح النظام</span></span></div><div class="st-row" data-st="1"><span class="st-l"><span class="st-ic">&#9675;</span><span>تجهيز الذاكرة</span></span></div><div class="st-row" data-st="2"><span class="st-l"><span class="st-ic">&#9675;</span><span>تهيئة عامل التنفيذ</span></span></div><div class="st-row" data-st="3"><span class="st-l"><span class="st-ic">&#9675;</span><span>فحص الذاكرة</span></span></div><div class="st-row" data-st="4"><span class="st-l"><span class="st-ic">&#9675;</span><span>إعداد نواة النظام</span></span></div><div class="st-row" data-st="5"><span class="st-l"><span class="st-ic">&#9675;</span><span>تحميل GoldHEN</span></span></div><div class="st-note">نصيحة: بعد حفظ الصفحة في الذاكرة المؤقتة، اخرج وأوقف الاتصال بالإنترنت لمدة 7–9 ثوانٍ. يستغرق التشغيل عبر الإنترنت حوالي 83 ثانية.</div></div>
       <p id="elapsedMsg">0s</p>
-      <p id="doneLabel" aria-live="polite">DONE</p>
-      <div id="successMsg" aria-live="polite">Jailbroken</div>
-      <div id="failMsg" aria-live="polite">Jailbreak failed - refresh the page and try again</div>
+      <p id="doneLabel" aria-live="polite">اكتمل</p>
+      <div id="successMsg" aria-live="polite">تم التعديل بنجاح</div>
+      <div id="failMsg" aria-live="polite">تعذر إكمال التعديل — حدّث الصفحة وحاول مرة أخرى</div>
     </section>
 
     <section class="card postjb-info" id="loaderInfo" aria-label="الأدوات and console">
       <p class="label">الأدوات</p>
       <div id="payloadList" class="hi-row">
-        <div id="plGoldhen" class="hi-chip off"><span class="k">GoldHEN</span><b id="plGoldhenTag">WAIT</b></div>
+        <div id="plGoldhen" class="hi-chip off"><span class="k">GoldHEN</span><b id="plGoldhenTag">في الانتظار</b></div>
       </div>
       <p class="label">بيانات الجهاز</p>
       <div class="hi-row postjb-meta">
@@ -797,23 +853,21 @@ body.fail #runSteps{display:none!important}
     </section>
   </main>
 
-  <section class="settings card" id="settingsPanel" aria-label="Options">
-    <p class="label">Options</p>
-    <p class="label slim">Payload</p>
+  <section class="settings card" id="settingsPanel" aria-label="الخيارات">
+    <p class="label">الخيارات</p>
+    <p class="label slim">الأداة</p>
     <div class="opt" id="payloadTile">
       <span class="t">GoldHEN</span>
       <span class="d" id="payloadVer">v2.4b19.3</span>
     </div>
-    <p class="hint" id="payloadHint">GoldHEN for الإصدار 9.00 - 14.05</p>
+    <p class="hint" id="payloadHint">GoldHEN لإصدارات 9.00 - 14.05</p>
     <div class="recent-head">
-      <p class="label slim">Recent</p>
-      <span class="mini" id="historyClear" tabindex="0" role="button">Clear Log</span>
+      <p class="label slim">السجل الأخير</p>
+      <span class="mini" id="historyClear" tabindex="0" role="button">مسح السجل</span>
     </div>
     <div id="historyList" class="history"></div>
-    <p class="hint" id="historyEmpty">No runs yet</p>
+    <p class="hint" id="historyEmpty">لا توجد محاولات بعد</p>
   </section>
-
-  <footer id="footer"><b>Developed by <a href="https://github.com/X-F1REBALL-X" target="_blank" rel="noopener">X-F1REBALL-X</a></b></footer>
 </div>
 
 <div id="msg"></div>
@@ -2735,7 +2789,7 @@ document.getElementById("b").onclick=__go;
       return;
     }
     if (t === 'X1408S-RETRY') {
-      if (statusEl) statusEl.textContent = 'Please wait...';
+      if (statusEl) statusEl.textContent = 'يرجى الانتظار...';
       sendTail('RETRY');
       return;
     }
@@ -2756,7 +2810,7 @@ document.getElementById("b").onclick=__go;
       }
     }
     if (/^X1408S-(START|WORKER|MC|SCAN|RIG|G-T|WENTER|DCE|GOLDFETCH|PIVOT|MAIN|PSPAWN|PARKS)/.test(t)) {
-      if (statusEl) statusEl.textContent = 'Please wait...';
+      if (statusEl) statusEl.textContent = 'يرجى الانتظار...';
       setRunStep(2);
     }
 
